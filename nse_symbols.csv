@@ -1,0 +1,201 @@
+symbol,name,exchange
+RELIANCE,Reliance Industries,NSE
+TCS,Tata Consultancy Services,NSE
+INFY,Infosys,NSE
+HDFCBANK,HDFC Bank,NSE
+ICICIBANK,ICICI Bank,NSE
+SBIN,State Bank of India,NSE
+BHARTIARTL,Bharti Airtel,NSE
+ITC,ITC,NSE
+LT,Larsen & Toubro,NSE
+AXISBANK,Axis Bank,NSE
+KOTAKBANK,Kotak Mahindra Bank,NSE
+BAJFINANCE,Bajaj Finance,NSE
+BAJAJFINSV,Bajaj Finserv,NSE
+MARUTI,Maruti Suzuki India,NSE
+TITAN,Titan Company,NSE
+SUNPHARMA,Sun Pharmaceutical Industries,NSE
+HINDUNILVR,Hindustan Unilever,NSE
+ASIANPAINT,Asian Paints,NSE
+M&M,Mahindra & Mahindra,NSE
+TATASTEEL,Tata Steel,NSE
+TATAMOTORS,Tata Motors,NSE
+NTPC,NTPC,NSE
+POWERGRID,Power Grid Corporation of India,NSE
+ONGC,Oil & Natural Gas Corporation,NSE
+COALINDIA,Coal India,NSE
+WIPRO,Wipro,NSE
+HCLTECH,HCL Technologies,NSE
+TECHM,Tech Mahindra,NSE
+ADANIENT,Adani Enterprises,NSE
+ADANIPORTS,Adani Ports and SEZ,NSE
+ADANIGREEN,Adani Green Energy,NSE
+ADANIPOWER,Adani Power,NSE
+ATGL,Adani Total Gas,NSE
+BEL,Bharat Electronics,NSE
+HAL,Hindustan Aeronautics,NSE
+BHEL,Bharat Heavy Electricals,NSE
+IRFC,Indian Railway Finance Corporation,NSE
+RVNL,Rail Vikas Nigam,NSE
+IRCTC,Indian Railway Catering & Tourism,NSE
+DLF,DLF,NSE
+TRENT,Trent,NSE
+ETERNAL,Eternal,NSE
+JIOFIN,Jio Financial Services,NSE
+INDUSINDBK,IndusInd Bank,NSE
+BANKBARODA,Bank of Baroda,NSE
+PNB,Punjab National Bank,NSE
+CANBK,Canara Bank,NSE
+UNIONBANK,Union Bank of India,NSE
+IDFCFIRSTB,IDFC First Bank,NSE
+FEDERALBNK,Federal Bank,NSE
+AUBANK,AU Small Finance Bank,NSE
+IDBI,IDBI Bank,NSE
+LICI,Life Insurance Corporation of India,NSE
+SBILIFE,SBI Life Insurance,NSE
+HDFCLIFE,HDFC Life Insurance,NSE
+ICICIPRULI,ICICI Prudential Life Insurance,NSE
+ICICIGI,ICICI Lombard General Insurance,NSE
+HDFCAMC,HDFC Asset Management,NSE
+MUTHOOTFIN,Muthoot Finance,NSE
+MANAPPURAM,Manappuram Finance,NSE
+CHOLAFIN,Cholamandalam Investment,NSE
+SHRIRAMFIN,Shriram Finance,NSE
+BAJAJHLDNG,Bajaj Holdings & Investment,NSE
+PFC,Power Finance Corporation,NSE
+RECLTD,REC Limited,NSE
+IOC,Indian Oil Corporation,NSE
+BPCL,Bharat Petroleum,NSE
+GAIL,GAIL India,NSE
+HINDPETRO,Hindustan Petroleum,NSE
+VEDL,Vedanta,NSE
+HINDALCO,Hindalco Industries,NSE
+JSWSTEEL,JSW Steel,NSE
+JINDALSTEL,Jindal Steel & Power,NSE
+SAIL,Steel Authority of India,NSE
+NMDC,NMDC,NSE
+NATIONALUM,National Aluminium Company,NSE
+GRASIM,Grasim Industries,NSE
+ULTRACEMCO,UltraTech Cement,NSE
+AMBUJACEM,Ambuja Cements,NSE
+ACC,ACC,NSE
+SHREECEM,Shree Cement,NSE
+DABUR,Dabur India,NSE
+MARICO,Marico,NSE
+GODREJCP,Godrej Consumer Products,NSE
+COLPAL,Colgate-Palmolive India,NSE
+BRITANNIA,Britannia Industries,NSE
+NESTLEIND,Nestle India,NSE
+TATACONSUM,Tata Consumer Products,NSE
+PIDILITIND,Pidilite Industries,NSE
+DIVISLAB,Divi's Laboratories,NSE
+DRREDDY,Dr Reddy's Laboratories,NSE
+CIPLA,Cipla,NSE
+LUPIN,Lupin,NSE
+AUROPHARMA,Aurobindo Pharma,NSE
+ALKEM,Alkem Laboratories,NSE
+TORNTPHARM,Torrent Pharmaceuticals,NSE
+ZYDUSLIFE,Zydus Lifesciences,NSE
+BIOCON,Biocon,NSE
+APOLLOHOSP,Apollo Hospitals Enterprise,NSE
+MAXHEALTH,Max Healthcare Institute,NSE
+FORTIS,Fortis Healthcare,NSE
+LTIM,LTIMindtree,NSE
+MPHASIS,Mphasis,NSE
+PERSISTENT,Persistent Systems,NSE
+COFORGE,Coforge,NSE
+DIXON,Dixon Technologies,NSE
+KPITTECH,KPIT Technologies,NSE
+TATAELXSI,Tata Elxsi,NSE
+CYIENT,Cyient,NSE
+SIEMENS,Siemens,NSE
+ABB,ABB India,NSE
+CUMMINSIND,Cummins India,NSE
+CGPOWER,CG Power and Industrial Solutions,NSE
+POLYCAB,Polycab India,NSE
+HAVELLS,Havells India,NSE
+VOLTAS,Voltas,NSE
+BLUESTARCO,Blue Star,NSE
+CROMPTON,Crompton Greaves Consumer Electricals,NSE
+DIXON,Dixon Technologies,NSE
+INDIGO,InterGlobe Aviation,NSE
+EICHERMOT,Eicher Motors,NSE
+HEROMOTOCO,Hero MotoCorp,NSE
+BAJAJ-AUTO,Bajaj Auto,NSE
+TVSMOTOR,TVS Motor,NSE
+MOTHERSON,Samvardhana Motherson International,NSE
+BOSCHLTD,Bosch,NSE
+ASHOKLEY,Ashok Leyland,NSE
+APOLLOTYRE,Apollo Tyres,NSE
+MRF,MRF,NSE
+ZOMATO,Zomato,NSE
+NYKAA,FSN E-Commerce Ventures,NSE
+PAYTM,One97 Communications,NSE
+DELHIVERY,Delhivery,NSE
+INDIAMART,IndiaMART InterMESH,NSE
+POLICYBZR,PB Fintech,NSE
+SWIGGY,Swiggy,NSE
+NAUKRI,Info Edge India,NSE
+BSE,BSE,NSE
+MCX,Multi Commodity Exchange of India,NSE
+CDSL,Central Depository Services,NSE
+KAYNES,Kaynes Technology India,NSE
+DIXON,Dixon Technologies,NSE
+TITAGARH,Titagarh Rail Systems,NSE
+MAZDOCK,Mazagon Dock Shipbuilders,NSE
+COCHINSHIP,Cochin Shipyard,NSE
+GRSE,Garden Reach Shipbuilders & Engineers,NSE
+BDL,Bharat Dynamics,NSE
+ASTRAL,Astral,NSE
+DEEPAKNTR,Deepak Nitrite,NSE
+SRF,SRF,NSE
+PIIND,PI Industries,NSE
+COROMANDEL,Coromandel International,NSE
+UPL,UPL,NSE
+ESCORTS,Escorts Kubota,NSE
+PRESTIGE,Prestige Estates Projects,NSE
+OBEROIRLTY,Oberoi Realty,NSE
+LODHA,Macrotech Developers,NSE
+PHOENIXLTD,Phoenix Mills,NSE
+PAGEIND,Page Industries,NSE
+JUBLFOOD,Jubilant FoodWorks,NSE
+INDHOTEL,Indian Hotels Company,NSE
+TATAPOWER,Tata Power,NSE
+TORNTPOWER,Torrent Power,NSE
+NHPC,NHPC,NSE
+SJVN,SJVN,NSE
+IREDA,Indian Renewable Energy Development Agency,NSE
+HUDCO,Housing & Urban Development Corporation,NSE
+NLCINDIA,NLC India,NSE
+RITES,RITES,NSE
+CONCOR,Container Corporation of India,NSE
+CESC,CESC,NSE
+GMRINFRA,GMR Airports Infrastructure,NSE
+MGL,Mahanagar Gas,NSE
+IGL,Indraprastha Gas,NSE
+PETRONET,Petronet LNG,NSE
+ATUL,Atul,NSE
+AARTIIND,Aarti Industries,NSE
+AARTIDRUGS,Aarti Drugs,NSE
+DEEPAKFERT,Deepak Fertilisers and Petrochemicals,NSE
+CLEAN,Clean Science and Technology,NSE
+FINEORG,Fine Organic Industries,NSE
+NAVINFLUOR,Navin Fluorine International,NSE
+SRF,SRF,NSE
+ENDURANCE,Endurance Technologies,NSE
+MGL,Mahanagar Gas,NSE
+KEI,KEI Industries,NSE
+SUPREMEIND,Supreme Industries,NSE
+FINCABLES,Finolex Cables,NSE
+THERMAX,Thermax,NSE
+TIMKEN,Timken India,NSE
+SKFINDIA,SKF India,NSE
+SCHAEFFLER,Schaeffler India,NSE
+VGUARD,V-Guard Industries,NSE
+BATAINDIA,Bata India,NSE
+METROBRAND,Metro Brands,NSE
+RELAXO,Relaxo Footwears,NSE
+SONACOMS,Sona BLW Precision Forgings,NSE
+CRAFTSMAN,Craftsman Automation,NSE
+UNO MINDA,UNO Minda,NSE
+ZFCVINDIA,ZF Commercial Vehicle Control Systems India,NSE
